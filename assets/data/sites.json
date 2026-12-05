@@ -17,7 +17,7 @@
     {
         "name": "MSI Maker",
         "description": "A tool for turning a Python script into a Windows .msi installer.",
-        "url": "https://deathcipher.github.io/MSI-maker-download/",
+        "url": "https://deathcipher.github.io/MSI-Maker/",
         "category": "Tools"
     },
 
