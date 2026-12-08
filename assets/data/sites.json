@@ -34,5 +34,11 @@
         "url": "https://deathcipher.github.io/Local-Vault/",
         "category": "Tools"
     }
+        {
+        "name": "FS25 Field Ledger",
+        "description": "A Farming Simulator Field Legder",
+        "url": "https://deathcipher.github.io/FS25-Field-Ledger/",
+        "category": "Tools"
+    }
 
 ]
